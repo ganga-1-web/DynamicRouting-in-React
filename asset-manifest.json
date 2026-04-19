@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ganga-1-web/DynamicRouting-in-React.git/static/css/main.0c5d7662.css",
+    "main.js": "/ganga-1-web/DynamicRouting-in-React.git/static/js/main.c8c30e1f.js",
+    "static/js/453.e9e7ec89.chunk.js": "/ganga-1-web/DynamicRouting-in-React.git/static/js/453.e9e7ec89.chunk.js",
+    "index.html": "/ganga-1-web/DynamicRouting-in-React.git/index.html",
+    "main.0c5d7662.css.map": "/ganga-1-web/DynamicRouting-in-React.git/static/css/main.0c5d7662.css.map",
+    "main.c8c30e1f.js.map": "/ganga-1-web/DynamicRouting-in-React.git/static/js/main.c8c30e1f.js.map",
+    "453.e9e7ec89.chunk.js.map": "/ganga-1-web/DynamicRouting-in-React.git/static/js/453.e9e7ec89.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c5d7662.css",
+    "static/js/main.c8c30e1f.js"
+  ]
+}
